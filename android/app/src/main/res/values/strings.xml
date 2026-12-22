@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Triple Seven Luck</string>
+
+    <string name="app_title">TRIPLE SEVEN LUCK</string>
+    <string name="splash_subtitle">SIGNAL CIRCUIT ONLINE</string>
+    <string name="loading">LOADING</string>
+    <string name="logo_desc">Signal circuit emblem</string>
+
+    <string name="play">PLAY</string>
+    <string name="menu">MENU</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="go">GO</string>
+    <string name="next">NEXT</string>
+    <string name="back">BACK</string>
+    <string name="close">CLOSE</string>
+    <string name="resume">RESUME</string>
+    <string name="quit_circuit">QUIT CIRCUIT</string>
+    <string name="claim">CLAIM</string>
+    <string name="claimed">CLAIMED ✓</string>
+    <string name="cancel">CANCEL</string>
+    <string name="reset">RESET</string>
+
+    <string name="menu_tagline">THREE GATES · ONE SIGNAL · ZERO NOISE</string>
+    <string name="menu_balance">BALANCE</string>
+    <string name="menu_disclaimer">VIRTUAL CREDITS ONLY · 18+ VISUAL STYLE · NO REAL MONEY</string>
+    <string name="menu_cta_caption">NODE %1$02d · %2$d ROUNDS · %3$d FUSES</string>
+    <string name="menu_stats_hint">RUN YOUR FIRST CIRCUIT TO LOG STATS</string>
+    <string name="stat_best_circuit">BEST CIRCUIT</string>
+    <string name="stat_top_streak">TOP STREAK</string>
+    <string name="stat_cards">CARDS</string>
+    <string name="tile_level_map">LEVEL MAP</string>
+    <string name="tile_collection">COLLECTION</string>
+    <string name="tile_missions">MISSIONS</string>
+    <string name="tile_tutorial">TUTORIAL</string>
+    <string name="tile_settings">SETTINGS</string>
+    <string name="count_nodes">%1$d / %2$d NODES</string>
+    <string name="count_cards">%1$d / %2$d CARDS</string>
+    <string name="count_active">%1$d / %2$d ACTIVE</string>
+    <string name="count_steps">%1$d STEPS</string>
+
+    <string name="game_round">ROUND %1$d / %2$d</string>
+    <string name="game_node">NODE %1$02d</string>
+    <string name="game_credits">CREDITS %1$s</string>
+    <string name="game_hint">PRESS A SLOT TO CYCLE ITS GLYPH · PRESS A LANE TO ROUTE THE TOKEN</string>
+    <string name="gate_one">GATE I</string>
+    <string name="gate_two">GATE II</string>
+    <string name="gate_three">GATE III</string>
+    <string name="gate_armed">?</string>
+    <string name="gate_scan">SCAN</string>
+    <string name="gate_boost">BOOST x%1$d</string>
+    <string name="target_caption">TARGET</string>
+    <string name="lane_axis">AXIS</string>
+    <string name="lane_flux">FLUX</string>
+    <string name="lane_edge">EDGE</string>
+    <string name="lane_bias">x%1$d BIAS</string>
+    <string name="lane_no_bias">NO BIAS</string>
+    <string name="pay_one">1 MATCH</string>
+    <string name="pay_two">2 MATCH</string>
+    <string name="pay_triple">TRIPLE</string>
+    <string name="streak_caption">STREAK</string>
+    <string name="overdrive_ready">OVERDRIVE READY · NEXT PAYOUT x2</string>
+    <string name="auto_transmit">AUTO TRANSMIT</string>
+    <string name="fuse_caption">FUSES</string>
+    <string name="desc_back_home">Return to the hub</string>
+    <string name="desc_pause">Hold the circuit</string>
+    <string name="desc_transmitting">Transmitting</string>
+    <string name="desc_glyph">%1$s glyph</string>
+    <string name="desc_selected">Selected</string>
+    <string name="desc_not_selected">Not selected</string>
+    <string name="desc_locked">Locked</string>
+
+    <string name="glyph_seven">SEVEN</string>
+    <string name="glyph_bolt">BOLT</string>
+    <string name="glyph_prism">PRISM</string>
+    <string name="glyph_orb">ORB</string>
+    <string name="glyph_helix">HELIX</string>
+
+    <string name="pause_title">CIRCUIT PAUSED</string>
+    <string name="pause_body">ROUND %1$d / %2$d · BANKED %3$s · FUSES %4$d</string>
+
+    <string name="result_complete">CIRCUIT COMPLETE</string>
+    <string name="result_lost">CIRCUIT LOST</string>
+    <string name="result_perfect">TRIPLE SIGNAL LOCKED</string>
+    <string name="result_sub">NODE %1$02d · TARGET %2$s</string>
+    <string name="result_round">R%1$d</string>
+    <string name="result_blank">—</string>
+    <string name="result_dead">0x</string>
+    <string name="result_gain">+%1$s</string>
+    <string name="result_matches_of">%1$d / 3</string>
+    <string name="stat_win">WIN</string>
+    <string name="stat_best_streak">BEST STREAK</string>
+    <string name="stat_matches">MATCHES</string>
+    <string name="unlock_card">SIGNAL CARD DECODED</string>
+    <string name="unlock_node">NODE %1$02d UNLOCKED</string>
+    <string name="unlock_mission">MISSION COMPLETE</string>
+    <string name="unlock_none">NO DECODE · RAISE THE TARGET NEXT RUN</string>
+    <string name="reserve_restored">SIGNAL RESERVE RESTORED · %1$d CREDITS</string>
+    <string name="result_hint">FINISH A CIRCUIT TO BANK CREDITS</string>
+
+    <string name="tutorial_title">TUTORIAL</string>
+    <string name="tutorial_step">%1$d / %2$d</string>
+    <string name="tutorial_title_1">PREDICT</string>
+    <string name="tutorial_body_1">Three gates lock one glyph each. Press a prediction slot to cycle it until it shows the glyph you expect that gate to lock.</string>
+    <string name="tutorial_title_2">ROUTE</string>
+    <string name="tutorial_body_2">A lane decides which gate carries your bias and how the payout table is shaped. AXIS is the steady lane, EDGE is the wild one.</string>
+    <string name="tutorial_title_3">TRANSMIT</string>
+    <string name="tutorial_body_3">The pulse runs down the rail and the gates lock from left to right. Matching gates pay from the lane table, doubled while OVERDRIVE is armed.</string>
+    <string name="tutorial_title_4">STREAK AND FUSES</string>
+    <string name="tutorial_body_4">Any match advances the streak meter. Three cells arm OVERDRIVE. A round with no match burns a fuse, and the second burn ends the circuit.</string>
+
+    <string name="level_map_title">LEVEL MAP</string>
+    <string name="level_cleared">%1$d / %2$d CLEARED</string>
+    <string name="level_locked_warning">CLEAR NODE %1$02d FIRST</string>
+    <string name="level_badge">%1$02d</string>
+    <string name="level_best">%1$s</string>
+
+    <string name="collection_title">COLLECTION</string>
+    <string name="collection_decoded">%1$d / %2$d DECODED</string>
+    <string name="collection_locked">LOCKED</string>
+    <string name="collection_empty">NO SHARDS DECODED YET · CLEAR A CIRCUIT TO UNLOCK</string>
+
+    <string name="card_1">SEVEN · PRIME RELAY</string>
+    <string name="card_2">BOLT · OVERLOAD</string>
+    <string name="card_3">PRISM · SPLIT BEAM</string>
+    <string name="card_4">ORB · DEEP CACHE</string>
+    <string name="card_5">HELIX · TWIN THREAD</string>
+    <string name="card_6">SEVEN · GOLD LOCK</string>
+    <string name="card_7">BOLT · ARC DRIVER</string>
+    <string name="card_8">PRISM · REFRACT KEY</string>
+    <string name="card_9">ORB · NULL CORE</string>
+    <string name="card_10">HELIX · SPIRAL RUNG</string>
+    <string name="card_11">SEVEN · TRIPLE CROWN</string>
+    <string name="card_12">BOLT · FINAL SURGE</string>
+    <string name="lore_1">The first relay ever soldered into the circuit. It still carries the cleanest signal on the board.</string>
+    <string name="lore_2">Built from a shorted rail. The crews kept it because nothing else survives a full overload.</string>
+    <string name="lore_3">Splits one pulse into three readable threads, which is why gate crews still trust the old prism.</string>
+    <string name="lore_4">A sealed cache of routing tables nobody has fully decoded. It hums when a triple locks.</string>
+    <string name="lore_5">Two strands wound around one core. Pull either strand and the other answers within a frame.</string>
+    <string name="lore_6">The gold lock refuses every pulse but the one it was cut for. Patient, exact, unbribable.</string>
+    <string name="lore_7">Drives an arc across a dead gate long enough for one more reading. Then it needs a rest.</string>
+    <string name="lore_8">Bends light around the gate frame so a scan can read the glyph before it settles.</string>
+    <string name="lore_9">A core with nothing inside it. The circuit routes around the hollow and runs faster for it.</string>
+    <string name="lore_10">A spiral rung climbs the rail one gate at a time and never loses its place in the order.</string>
+    <string name="lore_11">Three sevens stacked into one crown. Control rooms hang it over the board for luck they do not believe in.</string>
+    <string name="lore_12">The last card cut from the original board. Every surge after it has been a copy.</string>
+
+    <string name="missions_title">MISSIONS</string>
+    <string name="mission_progress">%1$d / %2$d</string>
+    <string name="mission_reward">%1$d CREDITS</string>
+    <string name="mission_1">LOCK THREE TRIPLE SIGNALS</string>
+    <string name="mission_2">CLEAR A CIRCUIT WITH BOTH FUSES INTACT</string>
+    <string name="mission_3">FILL THE STREAK METER</string>
+    <string name="mission_4">ROUTE TEN TOKENS THROUGH EDGE</string>
+    <string name="mission_5">BANK 2000 CREDITS IN ONE CIRCUIT</string>
+    <string name="mission_6">DECODE SIX SIGNAL CARDS</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="setting_reduced_motion">REDUCED MOTION</string>
+    <string name="setting_gate_speed">GATE LOCK SPEED</string>
+    <string name="setting_glyph_labels">GLYPH LABELS</string>
+    <string name="setting_high_contrast">HIGH CONTRAST GATES</string>
+    <string name="setting_reset">RESET PROGRESS</string>
+    <string name="speed_slow">SLOW</string>
+    <string name="speed_normal">NORMAL</string>
+    <string name="speed_fast">FAST</string>
+    <string name="reset_title">CLEAR ALL CIRCUIT DATA?</string>
+    <string name="reset_body">Nodes, signal cards, missions and stats return to their starting state and the balance resets to 1,000 credits.</string>
+    <string name="setting_on">ON</string>
+    <string name="setting_off">OFF</string>
+</resources>
